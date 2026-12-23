@@ -1,0 +1,123 @@
+[
+  {
+    "company": "DemoTech",
+    "job_role": "Python Developer",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Git",
+      "Flask",
+      "REST API"
+    ],
+    "preferred_skills": [
+      "Docker",
+      "AWS"
+    ],
+    "education": [
+      "B.Tech",
+      "B.E.",
+      "Computer Science"
+    ],
+    "job_description": "Fictional Python Developer position at DemoTech. Required skills: Python,SQL,Git,Flask,REST API. Preferred skills: Docker,AWS. Education: B.Tech, B.E. or Computer Science."
+  },
+  {
+    "company": "DemoTech",
+    "job_role": "Data Analyst",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Pandas",
+      "Statistics"
+    ],
+    "preferred_skills": [
+      "Power BI",
+      "Tableau"
+    ],
+    "education": [
+      "B.Tech",
+      "B.E.",
+      "Computer Science"
+    ],
+    "job_description": "Fictional Data Analyst position at DemoTech. Required skills: SQL,Excel,Pandas,Statistics. Preferred skills: Power BI,Tableau. Education: B.Tech, B.E. or Computer Science."
+  },
+  {
+    "company": "SampleCloud",
+    "job_role": "Backend Developer",
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "preferred_skills": [
+      "AWS",
+      "Redis"
+    ],
+    "education": [
+      "B.Tech",
+      "B.E.",
+      "Computer Science"
+    ],
+    "job_description": "Fictional Backend Developer position at SampleCloud. Required skills: Python,FastAPI,PostgreSQL,Docker. Preferred skills: AWS,Redis. Education: B.Tech, B.E. or Computer Science."
+  },
+  {
+    "company": "SampleCloud",
+    "job_role": "Frontend Developer",
+    "required_skills": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "React"
+    ],
+    "preferred_skills": [
+      "TypeScript",
+      "Git"
+    ],
+    "education": [
+      "B.Tech",
+      "B.E.",
+      "Computer Science"
+    ],
+    "job_description": "Fictional Frontend Developer position at SampleCloud. Required skills: JavaScript,HTML,CSS,React. Preferred skills: TypeScript,Git. Education: B.Tech, B.E. or Computer Science."
+  },
+  {
+    "company": "ExampleAI",
+    "job_role": "ML Engineer",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Scikit-learn",
+      "Pandas"
+    ],
+    "preferred_skills": [
+      "PyTorch",
+      "Docker"
+    ],
+    "education": [
+      "B.Tech",
+      "B.E.",
+      "Computer Science"
+    ],
+    "job_description": "Fictional ML Engineer position at ExampleAI. Required skills: Python,Machine Learning,Scikit-learn,Pandas. Preferred skills: PyTorch,Docker. Education: B.Tech, B.E. or Computer Science."
+  },
+  {
+    "company": "ExampleAI",
+    "job_role": "Data Engineer",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Spark"
+    ],
+    "preferred_skills": [
+      "AWS",
+      "Docker"
+    ],
+    "education": [
+      "B.Tech",
+      "B.E.",
+      "Computer Science"
+    ],
+    "job_description": "Fictional Data Engineer position at ExampleAI. Required skills: Python,SQL,ETL,Spark. Preferred skills: AWS,Docker. Education: B.Tech, B.E. or Computer Science."
+  }
+]
